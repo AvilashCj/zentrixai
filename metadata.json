@@ -1,0 +1,6 @@
+{
+  "name": "Zentrix AI",
+  "description": "Zentrix AI - Intelligent Automation. Infinite Possibilities. We build custom autonomous AI Agents, chatbots, and workflow automation that save hundreds of hours and help businesses scale faster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
